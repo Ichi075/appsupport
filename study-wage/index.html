@@ -53,7 +53,7 @@ class ThemeToggle extends HTMLElement {
         theme-toggle { position: fixed; top: 16px; right: 16px; z-index: 10; }
         theme-toggle button {
           display: inline-flex; align-items: center; gap: 8px;
-          height: 36px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+          width: 36px; height: 36px; padding: 0; justify-content: center; border-radius: 999px; cursor: pointer;
           border: 1px solid var(--border); background: var(--surface); color: var(--text);
           font-family: "LINE Seed JP", sans-serif; font-size: 13px; font-weight: 700;
           box-shadow: 0 1px 3px rgba(0,0,0,.12); transition: background .2s, color .2s, border-color .2s;
@@ -67,8 +67,8 @@ class ThemeToggle extends HTMLElement {
       root.dataset.theme = t;
       localStorage.setItem("theme", t);
       btn.innerHTML = t === "dark"
-        ? '<i data-lucide="sun"></i>ライト'
-        : '<i data-lucide="moon"></i>ダーク';
+        ? '<i data-lucide="sun"></i>'
+        : '<i data-lucide="moon"></i>';
       btn.setAttribute("aria-label", t === "dark" ? "ライトモードに切り替え" : "ダークモードに切り替え");
       if (window.lucide) lucide.createIcons();
     };
