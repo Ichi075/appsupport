@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>わいふぁいさんぽ プライバシーポリシー／サポート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+body{font-family:"LINE Seed JP",-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;max-width:720px;margin:0 auto;padding:24px 20px 64px;}
+h1{font-size:22px}h2{font-size:18px;margin-top:40px}
+:root{--bg:#ffffff;--text:#1a1a1a;--surface:#f4f4f5;--border:#d4d4d8;--link:#2563eb}
+:root[data-theme="dark"]{--bg:#121214;--text:#ececec;--surface:#1e1e21;--border:#3a3a3f;--link:#7aa7ff}
+body{background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+a{color:var(--link)}
+</style>
+</head>
+<body>
+<theme-toggle></theme-toggle>
+<h1>プライバシーポリシー</h1>
+<p>「わいふぁいさんぽ」（以下「本アプリ」）は、利用者の個人情報を収集しません。</p>
+<ul>
+<li>捕獲した精霊・図鑑・設定などのデータは、すべて利用者の端末内にのみ保存されます。開発者のサーバーへの送信は行いません</li>
+<li>接続中のWi-Fi名（SSID）は精霊の生成のために端末上でのみ使われ、外部へ送信されません。アクセスポイントの識別子（BSSID）は、そのままの形では保存せず、元に戻せないハッシュ値に変換して端末内に保存します</li>
+<li>位置情報の許可は、iOSの仕様上、接続中Wi-Fiの情報を読み取るために必要です。GPSによる位置座標の取得・保存・送信は行いません</li>
+<li>通信速度の目安を測るため、外部サーバーへの接続応答時間を計測することがあります。この計測で個人情報やWi-Fi名が送信されることはありません</li>
+<li>アカウント登録は不要で、氏名・メールアドレス等の個人情報の入力を求めることはありません</li>
+<li>利用状況の解析や広告のための第三者SDKは使用していません</li>
+<li>アプリ内課金の決済は Apple の App Store を通じて行われ、開発者が決済情報を取得することはありません</li>
+<li>挑戦状カードのシェア機能で生成される画像は、利用者が明示的に共有操作を行った場合にのみ、利用者の選択した送信先へ送られます。カード上のWi-Fi名は初期状態で伏せ字表示されます</li>
+<li>端末内のデータは、アプリを削除することで消去できます</li>
+</ul>
+<p>本ポリシーの内容は、必要に応じて改定されることがあります。改定した場合は本ページでお知らせします。</p>
+<p>制定日: 2026年12月31日</p>
+
+<h2>サポート</h2>
+<p>アプリの使い方や不具合のご連絡は、下記メールアドレスまでお願いします。</p>
+<p>連絡先: <a href="mailto:y.takase@ltdhonkoma.com">y.takase@ltdhonkoma.com</a></p>
+<h3>よくある質問</h3>
+<p><strong>Q. 精霊が捕獲できません</strong><br>
+A. 位置情報サービスがONか、本アプリへの位置情報の許可と「正確な位置情報」がONか、Wi-Fiに接続中かをご確認ください。iOSの仕様上、接続中Wi-Fiの情報を読み取るには位置情報の許可が必要です。</p>
+<p><strong>Q. オープンWi-Fiの精霊が進化しません</strong><br>
+A. 仕様です。暗号化されたWi-Fiから生まれた精霊だけが進化します。</p>
+<p><strong>Q. 挑戦状カードにWi-Fi名が出ますか</strong><br>
+A. 初期状態では伏せ字です。表示するかどうかは任意で切り替えられます。</p>
+<p><strong>Q. 課金は月額ですか</strong><br>
+A. いいえ。「わいふぁいさんぽ マスターパック」は ¥980 の買い切りで、月額料金はかかりません。基本機能は無料で使えます。</p>
+<p><strong>Q. 機種変更したら購入はどうなりますか</strong><br>
+A. 同じ Apple ID であれば、アプリ内の「購入を復元」から無料で復元できます。</p>
+<p><strong>Q. データはどこに保存されますか</strong><br>
+A. すべて端末内です。サーバーへの送信は行っていません。</p>
+
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+class ThemeToggle extends HTMLElement {
+  connectedCallback() {
+    const root = document.documentElement;
+    this.innerHTML = `
+      <style>
+        theme-toggle { position: fixed; top: 16px; right: 16px; z-index: 10; }
+        theme-toggle button {
+          display: inline-flex; align-items: center; gap: 8px;
+          width: 36px; height: 36px; padding: 0; justify-content: center; border-radius: 999px; cursor: pointer;
+          border: 1px solid var(--border); background: var(--surface); color: var(--text);
+          font-family: "LINE Seed JP", sans-serif; font-size: 13px; font-weight: 700;
+          box-shadow: 0 1px 3px rgba(0,0,0,.12); transition: background .2s, color .2s, border-color .2s;
+        }
+        theme-toggle button:hover { opacity: .85; }
+        theme-toggle svg { width: 16px; height: 16px; }
+      </style>
+      <button type="button"></button>`;
+    const btn = this.querySelector("button");
+    const apply = (t) => {
+      root.dataset.theme = t;
+      localStorage.setItem("theme", t);
+      btn.innerHTML = t === "dark"
+        ? '<i data-lucide="sun"></i>'
+        : '<i data-lucide="moon"></i>';
+      btn.setAttribute("aria-label", t === "dark" ? "ライトモードに切り替え" : "ダークモードに切り替え");
+      if (window.lucide) lucide.createIcons();
+    };
+    const saved = localStorage.getItem("theme");
+    apply(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+    btn.addEventListener("click", () => apply(root.dataset.theme === "dark" ? "light" : "dark"));
+  }
+}
+customElements.define("theme-toggle", ThemeToggle);
+</script>
+</body>
+</html>
