@@ -16,3 +16,4 @@
 ## アプリ一覧
 
 - study-wage: https://ichi075.github.io/appsupport/study-wage/
+- wifi-zukan: https://ichi075.github.io/appsupport/wifi-zukan/
